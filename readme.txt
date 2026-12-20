@@ -2,14 +2,18 @@
 Author URI: http://paulschreiber.com/
 Plugin URI: http://paulschreiber.com/blog/2011/02/11/how-to-display-tweets-on-a-wordpress-page/
 Contributors: paulschreiber
-Tags: get_latest_tweets, tweet, tweets, twitter, formatting, list, shortcode
+Tags: get_latest_tweets, tweet, tweets, twitter, shortcode
 Requires at least: 3.0.4
 Tested up to: 4.3.1
-Stable tag: 0.3
+Stable tag: 0.3.1
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Adds a shortcode tag [get_latest_tweets username='somename'] to display an excerpt from your latest blog post.
+DEPRECATED: this plugin is no longer maintained and will not receive further updates.
 
 == Description ==
+
+**This plugin is deprecated.** It is no longer maintained, and I do not plan to update it or answer support requests. It uses version 1.1 of the Twitter API and may no longer work. Please use an alternative, or fork the code from https://github.com/paulschreiber/get-latest-tweets
 
 This plugin adds the ability to put a shortcode tag in any static page or post and have it display the latest tweets for a particular twitter user.
 
@@ -28,7 +32,15 @@ It generates markup like this, which you can style as desired:
 1. Put your Twitter credentials in twitter.api.keys.json. Make sure this file is *not* world-readable. You can get these from <https://dev.twitter.com/apps>
 1. Place `[get_latest_tweets username="somename"]` in your pages.
 
+== Upgrade Notice ==
+
+= 0.3.1 =
+This plugin is deprecated and no longer maintained.
+
 == Changelog ==
+
+= 0.3.1 =
+* Mark the plugin as deprecated. It is no longer maintained.
 
 = 0.3 =
 * More WordPress VIP coding standards

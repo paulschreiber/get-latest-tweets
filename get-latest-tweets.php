@@ -2,10 +2,12 @@
 /**
 Plugin Name: Get Latest Tweets
 Plugin URI: http://paulschreiber.com/blog/2011/02/11/how-to-display-tweets-on-a-wordpress-page/
-Description: Adds a shortcode tag [get_latest_tweets] to display an recent tweets
-Version: 0.3
+Description: DEPRECATED: no longer maintained. Adds a shortcode tag [get_latest_tweets] to display recent tweets
+Version: 0.3.1
 Author: Paul Schreiber
 Author URI: http://paulschreiber.com/
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
 
 /**
